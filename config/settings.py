@@ -28,8 +28,22 @@ env = environ.Env(
 environ.Env.read_env(BASE_DIR / ".env")
 
 SECRET_KEY = env("SECRET_KEY")
-DEBUG = env.bool("DEBUG")
 ALLOWED_HOSTS = env.list("ALLOWED_HOSTS")
+
+DEBUG = env.bool("DEBUG", default=False)
+
+CORS_ALLOWED_ORIGINS = [
+    "https://www.cdlsp.org",
+    "https://cdlsp.org",
+]
+
+CSRF_TRUSTED_ORIGINS = [
+    "https://cdlsp-backend.onrender.com",
+]
+
+SECURE_PROXY_SSL_HEADER = (
+    "HTTP_X_FORWARDED_PROTO", "https"
+)
 
 # SECURITY WARNING: keep the secret key used in production secret!
 
