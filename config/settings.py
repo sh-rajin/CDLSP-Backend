@@ -36,7 +36,7 @@ ALLOWED_HOSTS = [
     "cdlsp-backend.onrender.com",
 ]
 
-DEBUG = env.bool("DEBUG", default=False)
+# DEBUG = env.bool("DEBUG", default=False)
 
 CORS_ALLOWED_ORIGINS = [
     "https://www.cdlsp.org",
