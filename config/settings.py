@@ -35,6 +35,8 @@ DEBUG = env.bool("DEBUG", default=False)
 CORS_ALLOWED_ORIGINS = [
     "https://www.cdlsp.org",
     "https://cdlsp.org",
+    "https://cdlsp-backend.onrender.com",
+    
 ]
 
 CSRF_TRUSTED_ORIGINS = [
